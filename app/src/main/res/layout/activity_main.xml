@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@drawable/fondosteve">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="74dp"
+            android:layout_weight="1.7"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/boton_borrar"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/boton"
+                android:text="Borrar"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                android:translationX="300dp"
+                android:translationY="10dp" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/img_steve"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    app:srcCompat="@drawable/steve" />
+
+                <ImageView
+                    android:id="@+id/img_pelo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:visibility="invisible"
+                    app:srcCompat="@drawable/pelo" />
+
+                <ImageView
+                    android:id="@+id/img_polera"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:translationX="0dp"
+                    android:translationY="0dp"
+                    android:visibility="invisible"
+                    app:srcCompat="@drawable/polera" />
+
+                <ImageView
+                    android:id="@+id/img_pantalon"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:translationX="0dp"
+                    android:translationY="0dp"
+                    android:visibility="invisible"
+                    app:srcCompat="@drawable/pantalon" />
+
+                <ImageView
+                    android:id="@+id/img_zapato"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:translationX="0dp"
+                    android:translationY="0dp"
+                    android:visibility="invisible"
+                    app:srcCompat="@drawable/zapas" />
+
+                <ImageView
+                    android:id="@+id/img_reloj"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:translationX="0dp"
+                    android:translationY="0dp"
+                    android:visibility="invisible"
+                    app:srcCompat="@drawable/reloj" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Fila 1: Cabello y Polera -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="116dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <!-- Contenedor para botón Cabello y su barra de progreso -->
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:layout_weight="1">
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btn_cabello"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/boton2"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Cabello"
+                        android:textColor="@color/white"
+                        android:textSize="20sp"
+                        android:visibility="visible" />
+
+                    <ProgressBar
+                        android:id="@+id/barra1"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_marginStart="40dp"
+                        android:progressDrawable="@drawable/barra"
+                        android:max="100"
+                        android:progress="0"
+                        android:indeterminate="false"
+                        android:visibility="invisible" />
+                </FrameLayout>
+
+                <!-- Contenedor para botón Polera y su barra de progreso -->
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:layout_weight="1">
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btn_polera"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/boton2"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Polera"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+
+                    <ProgressBar
+                        android:id="@+id/barra2"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_marginStart="40dp"
+                        android:progressDrawable="@drawable/barra"
+                        android:max="100"
+                        android:progress="0"
+                        android:indeterminate="false"
+                        android:visibility="invisible" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <!-- Fila 2: Pantalón, Zapato y Reloj -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="121dp"
+                android:orientation="horizontal"
+                android:weightSum="3">
+
+                <!-- Contenedor para botón Pantalon y su barra de progreso -->
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:layout_weight="1">
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btn_pantalon"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="1dp"
+                        android:background="@drawable/boton2"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Pantalon"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+
+                    <ProgressBar
+                        android:id="@+id/barra3"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_margin="10dp"
+                        android:progressDrawable="@drawable/barra"
+                        android:max="100"
+                        android:progress="0"
+                        android:indeterminate="false"
+                        android:visibility="invisible" />
+                </FrameLayout>
+
+                <!-- Contenedor para botón Zapato y su barra de progreso -->
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:layout_weight="1">
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btn_zapato"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/boton2"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Zapato"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+
+                    <ProgressBar
+                        android:id="@+id/barra4"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_marginStart="20dp"
+                        android:progressDrawable="@drawable/barra"
+                        android:max="100"
+                        android:progress="0"
+                        android:indeterminate="false"
+                        android:visibility="invisible" />
+                </FrameLayout>
+
+                <!-- Contenedor para botón Reloj y su barra de progreso -->
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:layout_weight="1">
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btn_reloj"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        android:background="@drawable/boton2"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Reloj"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+
+                    <ProgressBar
+                        android:id="@+id/barra5"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:layout_marginStart="20dp"
+                        android:progressDrawable="@drawable/barra"
+                        android:max="100"
+                        android:progress="0"
+                        android:indeterminate="false"
+                        android:visibility="invisible" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
